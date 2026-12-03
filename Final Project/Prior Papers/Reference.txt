@@ -1,0 +1,223 @@
+1. 
+@article{wang2017automatic,
+  title={Automatic image-based plant disease severity estimation using deep learning},
+  author={Wang, Guan and Sun, Yu and Wang, Jianxin},
+  journal={Computational intelligence and neuroscience},
+  volume={2017},
+  number={1},
+  pages={2917536},
+  year={2017},
+  publisher={Wiley Online Library}
+}
+
+https://doi.org/10.1155/2017/2917536
+
+2.
+@article{mohanty2016using,
+  title={Using deep learning for image-based plant disease detection},
+  author={Mohanty, Sharada P and Hughes, David P and Salath{\'e}, Marcel},
+  journal={Frontiers in plant science},
+  volume={7},
+  pages={1419},
+  year={2016},
+  publisher={Frontiers Media SA}
+}
+
+https://doi.org/10.3389/fpls.2016.01419
+
+3.
+@article{geetharamani2019identification,
+  title={Identification of plant leaf diseases using a nine-layer deep convolutional neural network},
+  author={Geetharamani, GAPJ and Pandian, Arun},
+  journal={Computers \& Electrical Engineering},
+  volume={76},
+  pages={323--338},
+  year={2019},
+  publisher={Elsevier}
+}
+
+https://doi.org/10.1016/j.compeleceng.2019.04.011
+
+4. 
+@article{babalola2023deep,
+  title={Deep learning based classification of apple leaf diseases using alexnet},
+  author={Babalola, Felix Olanrewaju and Kpai, Nekabari Isabella and Toygar, {\"O}nsen},
+  journal={Computer Science},
+  number={IDAP-2023},
+  pages={67--74},
+  year={2023},
+  publisher={Ali KARCI}
+}
+
+https://doi.org/10.53070/bbd.1349566
+
+5.
+@inproceedings{tan2021efficientnetv2,
+  title={Efficientnetv2: Smaller models and faster training},
+  author={Tan, Mingxing and Le, Quoc},
+  booktitle={International conference on machine learning},
+  pages={10096--10106},
+  year={2021},
+  organization={PMLR}
+}
+
+6.
+@inproceedings{liu2021swin,
+  title={Swin transformer: Hierarchical vision transformer using shifted windows},
+  author={Liu, Ze and Lin, Yutong and Cao, Yue and Hu, Han and Wei, Yixuan and Zhang, Zheng and Lin, Stephen and Guo, Baining},
+  booktitle={Proceedings of the IEEE/CVF international conference on computer vision},
+  pages={10012--10022},
+  year={2021}
+}
+
+7.
+@inproceedings{woo2018cbam,
+  title={Cbam: Convolutional block attention module},
+  author={Woo, Sanghyun and Park, Jongchan and Lee, Joon-Young and Kweon, In So},
+  booktitle={Proceedings of the European conference on computer vision (ECCV)},
+  pages={3--19},
+  year={2018}
+}
+
+8.
+@inproceedings{selvaraju2017grad,
+  title={Grad-cam: Visual explanations from deep networks via gradient-based localization},
+  author={Selvaraju, Ramprasaath R and Cogswell, Michael and Das, Abhishek and Vedantam, Ramakrishna and Parikh, Devi and Batra, Dhruv},
+  booktitle={Proceedings of the IEEE international conference on computer vision},
+  pages={618--626},
+  year={2017}
+}
+
+9.
+@article{aboelenin2025hybrid,
+  title={A hybrid framework for plant leaf disease detection and classification using convolutional neural networks and vision transformer},
+  author={Aboelenin, Sherihan and Elbasheer, Foriaa Ahmed and Eltoukhy, Mohamed Meselhy and El-Hady, Walaa M and Hosny, Khalid M},
+  journal={Complex \& Intelligent Systems},
+  volume={11},
+  number={2},
+  pages={142},
+  year={2025},
+  publisher={Springer}
+}
+
+https://doi.org/10.1007/s40747-024-01764-x
+
+10.
+@article{chen2024using,
+  title={Using a hybrid convolutional neural network with a transformer model for tomato leaf disease detection},
+  author={Chen, Zhichao and Wang, Guoqiang and Lv, Tao and Zhang, Xu},
+  journal={Agronomy},
+  volume={14},
+  number={4},
+  pages={673},
+  year={2024},
+  publisher={MDPI}
+}
+
+https://doi.org/10.3390/agronomy14040673
+
+11.
+@article{borhani2022deep,
+  title={A deep learning based approach for automated plant disease classification using vision transformer},
+  author={Borhani, Yasamin and Khoramdel, Javad and Najafi, Esmaeil},
+  journal={Scientific Reports},
+  volume={12},
+  number={1},
+  pages={11554},
+  year={2022},
+  publisher={Nature Publishing Group UK London}
+}
+
+https://doi.org/10.1038/s41598-022-15163-0
+
+12.
+@article{ngugi2024revolutionizing,
+  title={Revolutionizing crop disease detection with computational deep learning: a comprehensive review},
+  author={Ngugi, Habiba N and Ezugwu, Absalom E and Akinyelu, Andronicus A and Abualigah, Laith},
+  journal={Environmental Monitoring and Assessment},
+  volume={196},
+  number={3},
+  pages={302},
+  year={2024},
+  publisher={Springer}
+}
+
+https://doi.org/10.1007/s10661-024-12454-z
+
+13.
+@article{shi2023recent,
+  title={Recent advances in plant disease severity assessment using convolutional neural networks},
+  author={Shi, Tingting and Liu, Yongmin and Zheng, Xinying and Hu, Kui and Huang, Hao and Liu, Hanlin and Huang, Hongxu},
+  journal={Scientific Reports},
+  volume={13},
+  number={1},
+  pages={2336},
+  year={2023},
+  publisher={Nature Publishing Group UK London}
+}
+
+https://doi.org/10.1038/s41598-023-29230-7
+
+14.
+@article{feng2022hyperspectral,
+  title={Hyperspectral monitoring of powdery mildew disease severity in wheat based on machine learning},
+  author={Feng, Zi-Heng and Wang, Lu-Yuan and Yang, Zhe-Qing and Zhang, Yan-Yan and Li, Xiao and Song, Li and He, Li and Duan, Jian-Zhao and Feng, Wei},
+  journal={Frontiers in Plant Science},
+  volume={13},
+  pages={828454},
+  year={2022},
+  publisher={Frontiers Media SA}
+}
+
+https://doi.org/10.3389/fpls.2022.828454
+
+15.
+@inproceedings{mehedi2022plant,
+  title={Plant leaf disease detection using transfer learning and explainable ai},
+  author={Mehedi, Md Humaion Kabir and Hosain, AKM Salman and Ahmed, Shafi and Promita, Samanta Tabassum and Muna, Rabeya Khatun and Hasan, Mehedi and Reza, Md Tanzim},
+  booktitle={2022 IEEE 13th annual information technology, electronics and mobile communication conference (IEMCON)},
+  pages={0166--0170},
+  year={2022},
+  organization={IEEE}
+}
+
+16.
+@article{nigar2024improving,
+  title={Improving plant disease classification with deep-learning-based prediction model using explainable artificial intelligence},
+  author={Nigar, Natasha and Faisal, Hafiz Muhammad and Umer, Muhammad and Oki, Olukayode and Lukose, Jose Manappattukunnel},
+  journal={IEEE access},
+  volume={12},
+  pages={100005--100014},
+  year={2024},
+  publisher={IEEE}
+}
+
+https://doi.org/10.1109/ACCESS.2024.3428553
+
+17.
+@article{nawaz2022robust,
+  title={A robust deep learning approach for tomato plant leaf disease localization and classification},
+  author={Nawaz, Marriam and Nazir, Tahira and Javed, Ali and Masood, Momina and Rashid, Junaid and Kim, Jungeun and Hussain, Amir},
+  journal={Scientific reports},
+  volume={12},
+  number={1},
+  pages={18568},
+  year={2022},
+  publisher={Nature Publishing Group UK London}
+}
+
+https://doi.org/10.1038/s41598-022-21498-5
+
+18.
+@article{xing2023evaluation,
+  title={The evaluation of the grade of leaf disease in apple trees based on pca-logistic regression analysis},
+  author={Xing, Bingqian and Wang, Dian and Yin, Tianzhen},
+  journal={Forests},
+  volume={14},
+  number={7},
+  pages={1290},
+  year={2023},
+  publisher={MDPI}
+}
+
+https://doi.org/10.3390/f14071290
